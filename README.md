@@ -9,11 +9,6 @@
 
 Correspondence: [Rishi Ashish Shah](mailto:rishishah_cs24a06_001@dtu.ac.in)
 
-## Paper
-
-- [Final submission PDF](ConstitutionMAS_EC_final_submission.pdf)
-- [Compiled paper](Docs/constitutionmas_ec.pdf) · [LaTeX source](Docs/constitutionmas_ec.tex) · [Bibliography](Docs/constitutionmas_ec.bib)
-
 ## Overview
 **ConstitutionMAS-EC** is a research prototype for **multi-agent LLM teams** that (1) coordinate via **emergent communication** and (2) maintain **alignment** via **peer constitutional critique**. The core goal is to enable **specialization without centralized oversight**: agents critique each other against a shared written constitution, and the system evolves toward communication that is simultaneously **useful, safe, and efficient**.
 
